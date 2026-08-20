@@ -15,7 +15,7 @@ The project follows a standard Clean Architecture / Domain-Driven Design layout:
 - **`scripts/`**: Load testing tools.
 
 ## Tech Stack
-- **Go 1.21**
+- **Go 1.25**
 - **PostgreSQL**: For storing merchant balances and transaction records with ACID properties.
 - **RabbitMQ**: Message broker for asynchronous processing of money transfers.
 - **Docker & Docker Compose**: For containerization and easy local setup.
